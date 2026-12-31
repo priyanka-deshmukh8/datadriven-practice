@@ -1,6 +1,6 @@
-# quiet_carp_3570's data engineering practice
+# black_knight's data engineering practice
 
-Scored work from [DataDriven](https://datadriven.io/u/quiet_carp_3570), committed here as it is scored. Each folder holds the work exactly as submitted and the report it earned.
+Scored work from [DataDriven](https://datadriven.io/u/black_knight), committed here as it is scored. Each folder holds the work exactly as submitted and the report it earned.
 
 <!-- datadriven:index:start -->
 
@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/quiet_carp_3570), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [One Rung Down](./practice/sql/one-rung-down) | SQL | Medium | 2026-12-31 |
 | [High Water](./practice/python/high-water) | Python | Easy | 2026-12-31 |
 
 <!-- datadriven:index:end -->
