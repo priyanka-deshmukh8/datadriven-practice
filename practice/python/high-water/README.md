@@ -1,0 +1,17 @@
+# High Water
+
+*Numbers fall but the record won't*
+
+[Python · Easy · on DataDriven](https://datadriven.io/problems/high_water)
+
+## How it went
+
+| | |
+|---|---|
+| Solved | 2026-12-31 |
+| Accepted | on the 2nd submission |
+| Time | under a minute |
+| Hints | none |
+| Concepts | Data Types, Type Conversion |
+
+The accepted solution is in [`solution.py`](./solution.py).
