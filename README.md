@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/black_knight), committed h
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Portrait of the Ordinary](./practice/python/portrait-of-the-ordinary) | Python | Easy | 2026-12-31 |
 | [One Rung Down](./practice/sql/one-rung-down) | SQL | Medium | 2026-12-31 |
 | [High Water](./practice/python/high-water) | Python | Easy | 2026-12-31 |
 
