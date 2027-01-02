@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/black_knight), committed h
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Below the Boardroom](./practice/sql/below-the-boardroom) | SQL | Easy | 2027-01-02 |
 | [Almost Too Much](./practice/python/almost-too-much) | Python | Medium | 2027-01-02 |
 | [North of the Line](./practice/sql/north-of-the-line) | SQL | Medium | 2027-01-01 |
 | [Where the Week Begins](./practice/python/where-the-week-begins) | Python | Hard | 2027-01-01 |
