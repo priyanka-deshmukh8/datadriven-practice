@@ -1,8 +1,8 @@
-SELECT employee_id, emp_name, department, salary
-FROM employees
-WHERE salary = (
-   SELECT DISTINCT salary
-   FROM employees
-   ORDER BY salary DESC
-   OFFSET 2 LIMIT 1
+WITH salary_rank AS (
+    SELECT * ,
+    DENSE_RANK() OVER (ORDER BY salary DESC) AS rnk
+    FROM employees
 )
+SELECT employee_id, emp_name, department, salary
+FROM salary_rank 
+WHERE rnk = 3;
